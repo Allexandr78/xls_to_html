@@ -1,0 +1,169 @@
+<html>
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <style>
+    .logoLeica {
+      text-align: right;
+      z-index: 1;
+      float: right;
+    }
+
+    .colText {
+      text-align: left;
+      font-size: 10pt;
+    }
+
+    .colNumber {
+      text-align: right;
+      padding-right: 0.5em;
+      font-size: 10pt;
+    }
+
+    .headerText {
+      font-family: courier;
+      font-size: 10pt;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="logo">
+    </div>
+  <h2>Protokol měření GNSS - RTK</h2>
+  <span class="headerText">Název zakázky: <br /></span>
+  <span class="headerText">Autor: <br /></span>
+  <span class="headerText">Popis: <br /></span>
+  <span class="headerText">
+    Typ přístroje: CS20<br />
+    Výrobní číslo: 3279654<br />
+    Typ přístroje: CS20<br />
+    Výrobní číslo: 3279654<br />
+    Typ přístroje: CS20<br />
+    Výrobní číslo: 3279654<br />
+  </span>
+  <span class="headerText">Použitý software:   9.12</span><br /><br />
+  <span class="headerText">Souřadnicový systém: CZ_JT18</span><br />
+  <span class="headerText">Geoid: CZ_Bpv10</span><br />
+  <span class="headerText">CSCS soubor: CZ_JT18</span><br />
+  <span class="headerText">Elipsoid: Bessel</span><br />
+  <span class="headerText">Transformace: CZ-JT10</span><br />
+  <br />
+  <span class="headerText">Metoda průměru: Prostý</span><br />
+  <span class="headerText">Limit odchylky od průměru: Polohový = 0.050 m, Výškový = 0.075 m</span><br />
+  <span class="headerText">Počasí: Slunečno</span><br />
+  <br />
+
+  <h3>Seznam GNSS observací</h3>
+  <table border="0">
+    <tr bgcolor="rgb(128,128,128)">
+      <th style="text-align: center">
+        <span style="font-size: 10pt">ID bodu</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Y</span><br /><span style="font-size: 10pt">∆Y</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">X</span><br /><span style="font-size: 10pt">∆X</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">H</span><br /><span style="font-size: 10pt">∆H</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">H ant</span><br /><span style="font-size: 10pt">Impulsy</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Třída</span><br /><span style="font-size: 10pt">Podtřída</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Datum</span><br /><span style="font-size: 10pt">Mountpoint</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Čas</span><br /><span style="font-size: 10pt">3Dkval</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">PDOP</span><br /><span style="font-size: 10pt">GDOP</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">GPS+GLO</span><br /><span style="font-size: 10pt">GAL+BEI</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Kód</span><br /><span style="font-size: 10pt">Referenční síť</span>
+      </th>
+    </tr>
+    {rows}
+  </table>
+  <br />
+  <span style="font-family: courier; font-size: 10pt; font-weight: bold">Legenda tříd:</span><br />
+  <span style="font-family: courier; font-size: 10pt">measured - měřený bod</span><br />
+  <span style="font-family: courier; font-size: 10pt">navigated - bod měřený s nízkou přesností</span><br />
+  <span style="font-family: courier; font-size: 10pt">averaged - průměr z měřených bodů</span><br /><br />
+  <span style="font-family: courier; font-size: 10pt; font-weight: bold">Podtřída:</span><br />
+  <span style="font-family: courier; font-size: 10pt">GPS phase - ambiguity byly určeny jako celá čísla
+    (Fixed)</span><br />
+  <span style="font-family: courier; font-size: 10pt">GPS code - kódové měření (Float)</span><br /><br>
+  <span style="font-family: courier; font-size: 10pt; font-weight: bold">H-ant:</span><br />
+  <span style="font-family: courier; font-size: 10pt">
+    Výška anteny:Výška antény je uváděna k ARP (Antenna reference
+    point=Základnový bod antény)</span><br /><br>
+
+  <span style="font-family: courier; font-size: 10pt; font-weight: bold">Pozn.:</span><br />
+  <span style="font-family: courier; font-size: 10pt">V protokolu jsou uvedeny souřadnice zaokrouhlené. </span><br />
+
+  <span style="font-family: courier; font-size: 10pt">Průměry byly
+    vypočteny ze souřadnic nezaokrouhlených, z měření neoznačených písmenem
+    "N".</span><br />
+  <span style="font-family: courier; font-size: 10pt"> Měření označená
+    symboly "N*", "N+", "N|" či "N" nebyly při výpočtu průměru použity.</span><br />
+  <span style="font-family: courier; font-size: 10pt">Měření označená
+    symboly "*", "+" či "|" byly uživatelem nastaveny na užít při výpočtu
+    průměru - "ANO".</span><br />
+  <span style="font-family: courier; font-size: 10pt">"*" - překročen
+    nastavený limit odchylky od průměru v poloze i výšce</span><br />
+  <span style="font-family: courier; font-size: 10pt">"+" - překročen
+    nastavený limit odchylky od průměru v poloze</span><br />
+  <span style="font-family: courier; font-size: 10pt">"|" - překročen
+    nastavený limit odchylky od průměru ve výšce</span><br />
+  <span style="font-family: courier; font-size: 10pt">"N" - uživatelem
+    nastaveno na užít při výpočtu průměru - "NE"</span><br />
+  <br />
+  <span style="font-family: courier; font-size: 10pt">Pokud není pro
+    daný opakovaně měřený bod průměr v protokolu uveden a zároveň jsou v
+    protoklu uvedeny odchylky od průměru, byl průměr bodu vypočten z měření GNSS
+    v kombinaci s jinou měřickou metodou, typicky měření TPS.</span><br />
+
+  <span style="font-family: courier; font-size: 10pt">Výběr měření
+    použitých při výpočtu průměru lze upravit v programu Captivate editací
+    průměru v seznamu souřadnic.</span><br />
+
+  <span style="font-family: courier; font-size: 10pt">Všechny délkové jednotky jsou uvedeny v metrech.</span><br />
+  <br />
+  <span style="font-family: courier; font-size: 10pt; font-weight: bold">Seznam průměrů GNSS observac.</span>
+  <br />
+
+  <table border="0">
+    <tr bgcolor="rgb(128,128,128)">
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Bod</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Y</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">X</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">H</span>
+      </th>
+      <th style="text-align: center">
+        <span style="font-size: 10pt">Kód</span>
+      </th>
+    </tr>
+  </table>
+
+  <br />
+
+  <span style="font-family: courier; font-size: 10pt">Konec protokolu.</span>
+</body>
+
+</html>
